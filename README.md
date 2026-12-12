@@ -1,2 +1,0 @@
-# sindh-gp-fund
-GP FUND ADVANCE CALCULATOR
